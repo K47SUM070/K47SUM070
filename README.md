@@ -1,49 +1,37 @@
-# Deja Tu Huella Borrador #1
+# Juan Bautista Coria · PauJBC
 
-MVP de e-commerce para una tienda de indumentaria local en Argentina.
+**Desarrollo web · Soporte IT · Linux · Ciberseguridad en formación**
 
-## Stack
+Soy Pau, de Argentina. Desarrollo sitios web, resuelvo problemas de hardware y software y documento lo que aprendo con proyectos prácticos. Me preparo para trabajar como analista SOC L1.
 
-- Next.js 15
-- TypeScript
-- Tailwind CSS
-- shadcn/ui style components
-- lucide-react
-- framer-motion
-- react-hook-form
-- zod
+[Portfolio](https://paujbc-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/pau-coria-1605792b0/) · [Workana](https://www.workana.com/freelancer/b50e822d7e9939b042a6feba6658657e)
 
-## Cómo correrlo
+## Qué hago
 
-```bash
-npm install
-npm run dev
-```
+- **Desarrollo web:** interfaces adaptables a móvil, landing pages, catálogos e integración de APIs. Trabajo con HTML, CSS, JavaScript, React, Vite, Next.js, Node.js y MongoDB.
+- **Soporte IT y Linux:** diagnóstico de hardware y software, mantenimiento, terminal, Bash, Python y Git.
+- **Ciberseguridad defensiva:** prácticas de análisis de registros, triaje de incidentes, cronologías y tickets con evidencias simuladas.
+- **Producción audiovisual:** música, edición de video y contenido digital bajo la identidad PauJBC.
 
-Abrí `http://localhost:3000`.
+## Proyectos públicos
 
-## Scripts
+| Proyecto | Qué muestra |
+| --- | --- |
+| [PauJBC Portfolio](https://github.com/K47SUM070/paujbc-portfolio) | Presentación de trabajos y servicios con React y Vite. |
+| [SOC L1 Lab](https://github.com/K47SUM070/soc-l1-lab) | Laboratorio educativo de investigación y documentación de incidentes con datos simulados. |
+| [Kali en Guardia](https://github.com/K47SUM070/kali-en-guardia) | Taller en español de Linux, terminal, registros SSH, correo y Python. |
+| [Deja Tu Huella](https://github.com/K47SUM070/Dejatuhuella) | Proyecto web de venta de indumentaria. |
 
-- `npm run dev`
-- `npm run lint`
-- `npm run build`
-- `npm run start`
+## En desarrollo: MOSI · Beta
 
-## Alcance del MVP
+Estoy trabajando en **MOSI**, mi asistente personal para Linux, orientado a organizar tareas y acompañar mi trabajo técnico. Es un proyecto en **versión beta**, con desarrollo y pruebas en curso.
 
-- Home
-- Catálogo con búsqueda y filtros
-- Categorías
-- Detalle de producto con variantes
-- Carrito persistente en `localStorage`
-- Checkout validado
-- Contacto
-- FAQ
-- Política de envíos
-- Páginas legales
+**El repositorio de MOSI es privado.** Esta presentación comunica el proyecto sin publicar su código ni información interna.
 
-## Shipping
+## Formación y objetivo
 
-- Método principal: Correo Argentino
-- Mensajería explícita para pueblos y localidades cercanas
-- Estimador placeholder preparado para integración futura
+Aprendo mediante laboratorios, documentación técnica y formación autodirigida. Mi foco actual es fortalecer desarrollo web, automatización con Python y Bash, y análisis defensivo para SOC L1. Las prácticas publicadas son educativas y no representan incidentes de clientes.
+
+## Contacto
+
+Disponible para proyectos freelance y oportunidades de trabajo remoto. Podés conocer mis trabajos en el [portfolio](https://paujbc-portfolio.vercel.app) o contactarme por [LinkedIn](https://www.linkedin.com/in/pau-coria-1605792b0/) y [Workana](https://www.workana.com/freelancer/b50e822d7e9939b042a6feba6658657e).
